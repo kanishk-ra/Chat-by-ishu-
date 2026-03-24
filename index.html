@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ChatSou</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topbar">
+  <i class="fa fa-arrow-left"></i>
+
+  <img id="pfp" class="pfp"
+       src="https://i.imgur.com/1XK9Q3L.png">
+
+  <div class="contact-info">
+    <input id="contactName" value="Contact Name">
+    <div class="status">online</div>
+  </div>
+
+  <div class="header-icons">
+    <i class="fa fa-video"></i>
+    <i class="fa fa-phone"></i>
+    <i class="fa fa-ellipsis-vertical"></i>
+  </div>
+</div>
+
+<div id="chat" class="chat"></div>
+
+<div class="input-area">
+  <i class="fa fa-face-smile"></i>
+  <i class="fa fa-paperclip"></i>
+  <i class="fa fa-camera"></i>
+
+  <input id="msgInput" placeholder="Type a message">
+  <button onclick="openChooser()">Send</button>
+</div>
+
+<!-- sender chooser -->
+<div id="chooser" class="chooser hidden">
+  <div class="chooser-box">
+    <p>Send as</p>
+    <button onclick="sendMessage('me')">Me</button>
+    <button onclick="sendMessage('other')">Other</button>
+  </div>
+</div>
+
+<input type="file" id="filePicker" accept="image/*" hidden>
+
+<script src="script.js"></script>
+</body>
+</html>
